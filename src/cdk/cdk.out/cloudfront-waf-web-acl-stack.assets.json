@@ -1,0 +1,21 @@
+{
+  "version": "41.0.0",
+  "files": {
+    "fdbc28f9ee73858c6a45123dc53c0670fcbfc7dc8b61da8a1f8af3e6df972b01": {
+      "displayName": "cloudfront-waf-web-acl-stack Template",
+      "source": {
+        "path": "cloudfront-waf-web-acl-stack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-us-east-1": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-us-east-1",
+          "objectKey": "fdbc28f9ee73858c6a45123dc53c0670fcbfc7dc8b61da8a1f8af3e6df972b01.json",
+          "region": "us-east-1",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-us-east-1"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
